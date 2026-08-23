@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preserve Original Intent"
+  short_description: "Keep corrections from becoming new requirements"
+  default_prompt: "Use $preserve-original-intent to revise this task without turning feedback on an extra change into a new requirement."
